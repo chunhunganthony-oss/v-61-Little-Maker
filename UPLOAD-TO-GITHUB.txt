@@ -1,0 +1,20 @@
+LITTLE MAKER — COMPACT GITHUB PACKAGE v62 — 7 December 2026
+
+1. Unzip this download on your computer.
+2. On your existing v-61-Little-Maker repository, choose Add file > Upload files.
+3. Drag the CONTENTS of this folder into GitHub: index.html, media and the other
+   small files. Do not upload the ZIP itself or the enclosing folder.
+   Command + Shift + . shows the hidden .nojekyll file on a Mac; include it too.
+4. Wait until every file finishes uploading, then click Commit changes.
+5. In Settings > Pages, select Deploy from a branch, main, / (root), then Save.
+6. Once deployment completes, open:
+   https://chunhunganthony-oss.github.io/v-61-Little-Maker/
+
+This is the complete v61 game with smaller web media, including direct sand
+brushing, Pip standing beside the table, the bus game, all five worlds, films,
+music, assembly and painting. No game, film or music track has been removed.
+Films are web-sized up to 720p without cropping or shortening. Images keep
+their dimensions/transparency. Original full-quality media remains in your
+local project and earlier review packages.
+
+Prepared locally; not uploaded or published by this packaging step.
