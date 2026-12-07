@@ -2,7 +2,7 @@
 
 Little ideas. Useful things.
 
-A playful 3D learning prototype where children explore five themed worlds,
+A playful 3D learning prototype where children (under 5) explore five themed worlds,
 count and match, uncover hidden shells, help friends ride the bus, and build
 and paint their own wooden toys at their own pace.
 
